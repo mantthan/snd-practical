@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S1 - MCQ</title>
+    <style>
+        body {
+            background-color: #111;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        /* App Navigation Bar */
+        .app-nav {
+            width: 100%;
+            max-width: 650px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .back-btn {
+            color: #a855f7;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* The Physical Page Dimensions */
+        .journal-page {
+            width: 650px;
+            height: 1010px; /* 30 lines exactly */
+            background-color: #fdfdfd;
+            border: 1px solid #ccc;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            margin-bottom: 40px;
+            position: relative;
+            box-sizing: border-box;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        /* The Custom MS Logo */
+        .ms-logo {
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            width: 45px;
+            height: 45px;
+        }
+
+        .margin-line {
+            position: absolute;
+            left: 90px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            border-left: 1px solid #999;
+            border-right: 1px solid #999;
+        }
+
+        .header-box {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            width: 140px;
+            height: 44px;
+            border: 1px solid #333;
+            border-radius: 3px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header-row {
+            flex: 1;
+            border-bottom: 1px solid #333;
+            display: flex;
+            align-items: center;
+            padding-left: 5px;
+            font-size: 12px;
+            color: #333;
+        }
+        .header-row:last-child { border-bottom: none; }
+
+        .ruled-area {
+            position: absolute;
+            top: 75px; 
+            left: 95px; 
+            right: 0;
+            bottom: 0;
+        }
+
+        .line {
+            height: 30px;
+            border-bottom: 1px solid #b3d4ff;
+            line-height: 28px; 
+            padding-left: 10px;
+            box-sizing: border-box;
+            font-size: 18px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive; 
+            letter-spacing: 0.5px;
+            white-space: pre;
+        }
+
+        .black { color: #1a1a1a; font-weight: bold; }
+        .blue { color: #0033cc; }
+        .red { color: #cc0000; font-weight: bold; } /* For Answers */
+        .center { text-align: center; padding-right: 90px; } 
+        .indent { padding-left: 20px; } 
+        .handwriting { font-family: 'Comic Sans MS', cursive; color: #0033cc; margin-left: 10px; font-size: 14px;}
+    </style>
+</head>
+<body>
+
+    <div class="app-nav">
+        <a href="S1.html" class="back-btn" onclick="history.back(); return false;">← Back to Menu</a>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">01</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line black center">Section 5: Multiple Choice Questions (MCQ)</div> <div class="line black center">Topic: Right to Education (RTE) Act 2009</div> <div class="line"></div> <div class="line black">1. Which article mentions the right to free and compulsory</div> <div class="line black">   education for children aged 6 to 14 years?</div> <div class="line blue indent">A) Article 4         B) Article 3</div> <div class="line blue indent">C) Article 2         D) Article 5</div> <div class="line red indent">➔ Correct Answer: B) Article 3</div> <div class="line"></div> <div class="line black">2. Which article provides for the admission of children who</div> <div class="line black">   have not completed primary education to an appropriate class?</div> <div class="line blue indent">A) Article 6         B) Article 1</div> <div class="line blue indent">C) Article 4         D) Article 8</div> <div class="line red indent">➔ Correct Answer: C) Article 4</div> <div class="line"></div> <div class="line black">3. Which article includes the right of a child to transfer</div> <div class="line black">   from one school to another?</div> <div class="line blue indent">A) Article 2         B) Article 4</div> <div class="line blue indent">C) Article 3         D) Article 5</div> <div class="line red indent">➔ Correct Answer: D) Article 5</div> <div class="line"></div> <div class="line black">4. In which year was the RTE Act officially implemented?</div> <div class="line blue indent">A) 2005              B) 2008</div> <div class="line blue indent">C) 2009              D) 2010</div> <div class="line red indent">➔ Correct Answer: C) 2009</div> <div class="line"></div> <div class="line black">5. What is the main objective of the Right to Education Act?</div> <div class="line blue indent">A) Higher education  B) Free & compulsory primary edu.</div> <div class="line blue indent">C) Private schools   D) Teacher recruitment</div> <div class="line red indent">➔ Correct Answer: B) Free & compulsory primary edu.</div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">02</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">6. Which article contains the provision regarding the</div> <div class="line black">   establishment of new schools?</div> <div class="line blue indent">A) Article 2         B) Article 4</div> <div class="line blue indent">C) Article 6         D) Article 3</div> <div class="line red indent">➔ Correct Answer: C) Article 6</div> <div class="line"></div> <div class="line black">7. Which article states the duties of the government and</div> <div class="line black">   local authorities?</div> <div class="line blue indent">A) Article 2         B) Article 7</div> <div class="line blue indent">C) Articles 8 & 9    D) Article 3</div> <div class="line red indent">➔ Correct Answer: C) Articles 8 & 9</div> <div class="line"></div> <div class="line black">8. Which article states the duties of the parents?</div> <div class="line blue indent">A) Article 10        B) Article 12</div> <div class="line blue indent">C) Article 14        D) Article 13</div> <div class="line red indent">➔ Correct Answer: A) Article 10</div> <div class="line"></div> <div class="line black">9. Which article provides for pre-primary education for</div> <div class="line black">   children in the age group of 3 to 6 years?</div> <div class="line blue indent">A) Article 10        B) Article 11</div> <div class="line blue indent">C) Article 12        D) Article 13</div> <div class="line red indent">➔ Correct Answer: B) Article 11</div> <div class="line"></div> <div class="line black">10. Which article states the responsibilities of the school?</div> <div class="line blue indent">A) Article 12        B) Article 13</div> <div class="line blue indent">C) Article 11        D) Article 14</div> <div class="line red indent">➔ Correct Answer: A) Article 12</div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+</body>
+</html>

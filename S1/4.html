@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S1 - ICT Slides</title>
+    <style>
+        /* Base Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #000; /* Pure black for laser printing */
+        }
+
+        body {
+            background-color: #555;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* App Navigation Bar (Hidden during print) */
+        .app-nav {
+            width: 100%;
+            max-width: 210mm;
+            padding: 20px;
+        }
+        .back-btn {
+            color: #a855f7;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        /* The A4 Page Container */
+        .a4-page {
+            width: 210mm;
+            height: 297mm;
+            background-color: white;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2cm; /* Gap between the two slides */
+            position: relative;
+        }
+
+        /* The Individual Slide (Exactly 15 x 11.8 cm) */
+        .slide {
+            width: 15cm;
+            height: 11.8cm;
+            border: 1px dashed #aaa; /* Faint scissor guide */
+            position: relative;
+            background: white;
+            overflow: hidden;
+        }
+
+        /* The Dot-Matrix Sidebar (Space Filler) */
+        .sidebar {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 1.5cm;
+            /* Creates a light grey dot pattern */
+            background-image: radial-gradient(#999 1px, transparent 1px);
+            background-size: 4px 4px;
+            border-right: 2px solid #000;
+        }
+
+        /* Slide Content Area */
+        .content {
+            position: absolute;
+            left: 1.5cm; /* Starts after the sidebar */
+            top: 0;
+            right: 0;
+            bottom: 1.2cm; /* Leaves space for footer */
+            padding: 0.8cm 1cm;
+        }
+
+        /* Slide Header */
+        .slide-header {
+            font-size: 20px;
+            font-weight: bold;
+            border-bottom: 2px solid #000;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Slide Body & Bullet Points */
+        .slide-body {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        
+        .bullet {
+            display: flex;
+            margin-bottom: 12px;
+        }
+        
+        .bullet-icon {
+            margin-right: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Title Slide Special Formatting */
+        .title-slide-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            text-align: center;
+            padding-left: 1.5cm; /* Push past sidebar */
+        }
+        .main-title { font-size: 26px; font-weight: bold; margin-bottom: 10px; border-bottom: 2px solid #000; padding-bottom: 10px; }
+        .sub-title { font-size: 16px; margin-bottom: 5px; }
+        .student-info { margin-top: 25px; text-align: left; width: 80%; font-size: 14px; line-height: 1.6; }
+
+        /* Slide Footer */
+        .slide-footer {
+            position: absolute;
+            left: 1.5cm;
+            bottom: 0;
+            right: 0;
+            height: 1.2cm;
+            border-top: 1px solid #000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 1cm;
+            font-size: 11px;
+            font-style: italic;
+        }
+
+        /* --- PRINT INSTRUCTIONS --- */
+        @media print {
+            body { background: white; margin: 0; }
+            .app-nav { display: none; } /* Hides "Back" button on print */
+            .a4-page { box-shadow: none; margin: 0; page-break-after: always; }
+            /* This forces Chrome to use the exact A4 dimensions */
+            @page { size: A4 portrait; margin: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-nav">
+        <a href="S1.html" class="back-btn" onclick="history.back(); return false;">← Back to App</a>
+    </div>
+
+    <div class="a4-page">
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="title-slide-content">
+                <div class="main-title">Right to Information (RTI) Act, 2005</div>
+                <div class="sub-title">Information & Communication Technology (ICT)</div>
+                <div class="sub-title">Subject: Indian Society and Education (S-1)</div>
+                
+                <div class="student-info">
+                    <b>Student's Full Name:</b> ____________________<br>
+                    <b>College Name:</b> S.N.D. Adhyapak Vidyalay<br>
+                    <b>Roll No:</b> ________ &nbsp;&nbsp;&nbsp;&nbsp; <b>Class:</b> S.Y. D.El.Ed.
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Right to Information – Introduction</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>The Right to Information Act was officially implemented in the year 2005.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>It grants every citizen the fundamental right to obtain government information.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>This act is highly important to bring complete transparency to government work.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 2/10</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="a4-page">
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Main Objectives of RTI</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To significantly increase transparency in the government and public administration.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To provide citizens with the legal and statutory right to receive official information.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 3/10</span>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Fixing Accountability</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To fix the strict responsibility of government officers and public employees.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To create a high level of accountability in the administrative decision-making process.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 4/10</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="a4-page">
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Controlling Corruption</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To effectively stop corruption and bureaucratic malpractices in the country.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To ensure the proper, fair, and justified use of public taxpayer funds.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 5/10</span>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Strengthening Democracy</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To provide immense strength and stability to the Indian democratic system.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To actively increase the participation of common citizens in the daily administration.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 6/10</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="a4-page">
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Making Administration Efficient</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To make overall government operations much faster and more efficient.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To completely curb unnecessary administrative delays and arbitrary official decisions.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 7/10</span>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Citizen Empowerment</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To make the citizens of India highly aware, educated, and capable.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To create a deep awareness regarding their fundamental rights and constitutional duties.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 8/10</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="a4-page">
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Protecting Public Interest</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To fiercely protect the general public interest against private or selfish motives.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>To effectively bring justice to the weaker, marginalized sections of society.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 9/10</span>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="sidebar"></div>
+            <div class="content">
+                <div class="slide-header">Conclusion</div>
+                <div class="slide-body">
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>The Right to Information Act is a highly effective and powerful weapon for the citizens.</div></div>
+                    <div class="bullet"><span class="bullet-icon">❯</span><div>It is considered extremely useful for ensuring good governance and a transparent administration.</div></div>
+                </div>
+            </div>
+            <div class="slide-footer">
+                <span>Topic: RTI Act 2005</span>
+                <span>Subject: S-1</span>
+                <span>Slide 10/10</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

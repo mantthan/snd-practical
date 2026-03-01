@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S4 - Tutorial 1</title>
+    <style>
+        body {
+            background-color: #111;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        /* App Navigation Bar */
+        .app-nav {
+            width: 100%;
+            max-width: 650px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .back-btn {
+            color: #a855f7;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* The Physical Page Dimensions */
+        .journal-page {
+            width: 650px;
+            height: 1010px; /* 30 lines exactly */
+            background-color: #fdfdfd;
+            border: 1px solid #ccc;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            margin-bottom: 40px;
+            position: relative;
+            box-sizing: border-box;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        /* The Custom MS Logo */
+        .ms-logo {
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            width: 45px;
+            height: 45px;
+        }
+
+        .margin-line {
+            position: absolute;
+            left: 90px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            border-left: 1px solid #999;
+            border-right: 1px solid #999;
+        }
+
+        .header-box {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            width: 140px;
+            height: 44px;
+            border: 1px solid #333;
+            border-radius: 3px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header-row {
+            flex: 1;
+            border-bottom: 1px solid #333;
+            display: flex;
+            align-items: center;
+            padding-left: 5px;
+            font-size: 12px;
+            color: #333;
+        }
+        .header-row:last-child { border-bottom: none; }
+
+        .ruled-area {
+            position: absolute;
+            top: 75px; 
+            left: 95px; 
+            right: 0;
+            bottom: 0;
+        }
+
+        .line {
+            height: 30px;
+            border-bottom: 1px solid #b3d4ff;
+            line-height: 28px; 
+            padding-left: 10px;
+            box-sizing: border-box;
+            font-size: 18px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive; 
+            letter-spacing: 0.5px;
+            white-space: pre;
+        }
+
+        .black { color: #1a1a1a; font-weight: bold; }
+        .blue { color: #0033cc; }
+        .center { text-align: center; padding-right: 90px; } 
+        .indent { padding-left: 40px; } 
+        .handwriting { font-family: 'Comic Sans MS', cursive; color: #0033cc; margin-left: 10px; font-size: 14px;}
+    </style>
+</head>
+<body>
+
+    <div class="app-nav">
+        <a href="S4.html" class="back-btn" onclick="history.back(); return false;">← Back to Menu</a>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">01</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black center">Section 1: Tutorial (ट्युटोरियल)</div> <div class="line black center">प्रश्न: ज्ञानरचनावाद आणि शिक्षक याबद्दल माहिती लिहा.</div> <div class="line"></div> <div class="line black">१. प्रस्तावना</div> <div class="line"></div> <div class="line blue indent">शिक्षण ही एक निरंतर चालणारी आणि प्रवाही</div> <div class="line blue">प्रक्रिया आहे. काळानुसार शिक्षणाच्या पद्धतींमध्ये</div> <div class="line blue">आणि दृष्टिकोनामध्ये अनेक महत्त्वपूर्ण बदल झाले</div> <div class="line blue">आहेत. एकविसाव्या शतकातील शिक्षण व्यवस्थेत</div> <div class="line blue">'ज्ञानरचनावाद' (Constructivism) या विचारधारेला</div> <div class="line blue">अत्यंत महत्त्वाचे स्थान प्राप्त झाले आहे.</div> <div class="line blue">ज्ञानरचनावाद हा केवळ एक शिकवण्याचा दृष्टिकोन</div> <div class="line blue">नसून, ती एक संपूर्ण शैक्षणिक तत्त्वप्रणाली आहे.</div> <div class="line blue">या प्रणालीमध्ये विद्यार्थ्याला ज्ञानाचा निष्क्रीय</div> <div class="line blue">स्वीकारकर्ता न मानता, ज्ञानाचा सक्रिय निर्माता</div> <div class="line blue">मानले जाते. पारंपारिक शिक्षण पद्धतीत शिक्षक</div> <div class="line blue">हा ज्ञानाचा मुख्य स्रोत असायचा आणि विद्यार्थी</div> <div class="line blue">ते ज्ञान केवळ ग्रहण करायचे. परंतु, ज्ञानरचनावाद</div> <div class="line blue">या पारंपारिक विचारधारेला पूर्णपणे छेद देतो.</div> <div class="line blue">यामध्ये विद्यार्थी स्वतःच्या अनुभवांतून, सभोवतालच्या</div> <div class="line blue">वातावरणातून आणि इतरांशी होणाऱ्या आंतरक्रियेतून</div> <div class="line blue">स्वतःच्या ज्ञानाची रचना स्वतःच करत असतो.</div> <div class="line blue">अशा या नाविन्यपूर्ण आणि विद्यार्थी-केंद्रीत</div> <div class="line blue">शिक्षण प्रक्रियेत शिक्षकाची भूमिका पूर्णपणे</div> <div class="line blue">बदलून जाते. शिक्षक आता केवळ माहिती देणारा</div> <div class="line blue">न राहता, तो एक उत्तम मार्गदर्शक, सुलभक आणि</div> <div class="line blue">विद्यार्थ्यांच्या ज्ञाननिर्मितीच्या प्रक्रियेतील एक</div> <div class="line blue">अत्यंत महत्त्वाचा दुवा बनतो.</div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">02</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">२. ज्ञानरचनावादाचा अर्थ आणि स्वरूप</div> <div class="line"></div> <div class="line blue indent">ज्ञानरचनावाद या शब्दाचाच अर्थ 'ज्ञानाची रचना</div> <div class="line blue">करणे' असा होतो. मानसशास्त्रज्ञ जीन पियाजे आणि</div> <div class="line blue">लेव्ह व्हायगोट्स्की यांच्या संशोधन आणि सिद्धांतांवर</div> <div class="line blue">ज्ञानरचनावादाचा पाया उभा आहे. या सिद्धांतानुसार,</div> <div class="line blue">कोणतेही मूल कोरी पाटी घेऊन जन्माला येत नाही.</div> <div class="line blue">प्रत्येक मुलाकडे त्याच्या पूर्व-अनुभवांची आणि</div> <div class="line blue">परिसराची एक निश्चित समज असते. जेव्हा विद्यार्थी</div> <div class="line blue">नवीन माहिती पाहतो किंवा नवीन अनुभव घेतो,</div> <div class="line blue">तेव्हा तो त्या नवीन माहितीची सांगड त्याच्या जुन्या</div> <div class="line blue">किंवा पूर्व-ज्ञानाशी घालत असतो. या दोन गोष्टींच्या</div> <div class="line blue">एकत्रीकरणातून तो स्वतःचे असे एक नवीन ज्ञान</div> <div class="line blue">किंवा समज तयार करतो. या प्रक्रियेलाच खऱ्या</div> <div class="line blue">अर्थाने ज्ञानरचनावाद असे म्हणतात. याचे स्वरूप</div> <div class="line blue">पूर्णपणे कृतियुक्त आणि अनुभवजन्य असते. यामध्ये</div> <div class="line blue">पाठांतराला किंवा घोकंपट्टीला अजिबात थारा नसतो.</div> <div class="line blue">विद्यार्थी जे काही शिकतो, ते तो स्वतःच्या गतीने,</div> <div class="line blue">स्वतःच्या क्षमतेनुसार आणि स्वतःच्या स्वारस्यानुसार</div> <div class="line blue">शिकतो. त्यामुळे ज्ञानरचनावादी वर्गात प्रत्येक</div> <div class="line blue">विद्यार्थ्याची शिकण्याची पद्धत आणि त्याचा वेग</div> <div class="line blue">वेगळा असू शकतो, आणि या भिन्नतेचा आदर करणे</div> <div class="line blue">हे या प्रणालीचे मुख्य आणि अत्यंत महत्त्वाचे सूत्र आहे.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">03</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">३. पारंपारिक शिक्षण आणि ज्ञानरचनावाद यातील फरक</div> <div class="line"></div> <div class="line blue indent">ज्ञानरचनावादात शिक्षकाची भूमिका समजून घेण्यासाठी</div> <div class="line blue">पारंपारिक शिक्षण आणि ज्ञानरचनावाद यातील फरक</div> <div class="line blue">समजणे अत्यंत आवश्यक आहे. पारंपारिक शिक्षण</div> <div class="line blue">पद्धती ही पूर्णपणे 'शिक्षक-केंद्रीत' असते. यामध्ये</div> <div class="line blue">शिक्षक वर्गात बोलतात, माहिती देतात आणि विद्यार्थी</div> <div class="line blue">ती शांतपणे ऐकून घेतात. येथे वर्गातील शिस्तीवर</div> <div class="line blue">आणि पाठ्यपुस्तकावर जास्त भर दिला जातो. याउलट,</div> <div class="line blue">ज्ञानरचनावादी शिक्षण पद्धती ही 'विद्यार्थी-केंद्रीत'</div> <div class="line blue">असते. यामध्ये शिक्षकापेक्षा विद्यार्थ्याच्या कृतीला</div> <div class="line blue">आणि विचारांना जास्त महत्त्व असते. पारंपारिक</div> <div class="line blue">पद्धतीत ज्ञानाचे केवळ 'हस्तांतरण' होते, तर</div> <div class="line blue">ज्ञानरचनावादात खऱ्या अर्थाने ज्ञानाची 'निर्मिती' होते.</div> <div class="line blue">पूर्वी शिक्षक हा हुकूमशहा किंवा सर्वज्ञानी व्यक्तीसारखा</div> <div class="line blue">वागत असे, ज्याचे काम फक्त विद्यार्थ्यांच्या चुका</div> <div class="line blue">काढणे हे असायचे. परंतु आता शिक्षक हा विद्यार्थ्याचा</div> <div class="line blue">मित्र आणि मार्गदर्शक बनला आहे. पारंपारिक परीक्षेत</div> <div class="line blue">फक्त विद्यार्थ्याच्या स्मरणशक्तीची चाचणी घेतली</div> <div class="line blue">जाते, तर ज्ञानरचनावादात विद्यार्थ्याच्या आकलनाची,</div> <div class="line blue">त्याच्या विचार करण्याच्या क्षमतेची आणि त्याच्या</div> <div class="line blue">उपयोजन कौशल्याची खऱ्या अर्थाने पारख केली जाते.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">04</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">४. शिक्षकाची भूमिका - सुलभक आणि मार्गदर्शक</div> <div class="line"></div> <div class="line blue indent">ज्ञानरचनावादी शिक्षण प्रक्रियेत शिक्षकाची भूमिका</div> <div class="line blue">ही अत्यंत आव्हानात्मक आणि तितकीच महत्त्वाची</div> <div class="line blue">असते. येथे शिक्षक हा 'सुलभक' (Facilitator) म्हणून</div> <div class="line blue">काम करतो. सुलभक म्हणजे अशी व्यक्ती जी शिकण्याची</div> <div class="line blue">प्रक्रिया सोपी, आनंददायी आणि सहज साध्य करते.</div> <div class="line blue">शिक्षकाला थेट उत्तरे देण्याऐवजी, विद्यार्थ्याला स्वतः</div> <div class="line blue">उत्तर शोधण्यासाठी प्रवृत्त करावे लागते. जेव्हा विद्यार्थी</div> <div class="line blue">एखाद्या समस्येत अडकतो, तेव्हा शिक्षकाने त्याला</div> <div class="line blue">योग्य दिशा दाखवणे अपेक्षित असते. विद्यार्थ्याला विचार</div> <div class="line blue">करण्यासाठी चालना देणारे खुले प्रश्न विचारणे हे</div> <div class="line blue">ज्ञानरचनावादी शिक्षकाचे मुख्य कौशल्य आहे. याशिवाय,</div> <div class="line blue">शिक्षक हा एक उत्कृष्ट 'मार्गदर्शक' (Guide) असावा</div> <div class="line blue">लागतो. वर्गात विविध गटांमध्ये काम करत असताना</div> <div class="line blue">कोणत्या विद्यार्थ्याला कोणती अडचण येत आहे, याचे</div> <div class="line blue">बारकाईने निरीक्षण करून योग्य वेळी योग्य ती मदत</div> <div class="line blue">पुरवण्याचे काम शिक्षकाला करावे लागते. शिक्षकाने</div> <div class="line blue">विद्यार्थ्याला केवळ पुस्तकी ज्ञान न देता, त्याला स्वतःच्या</div> <div class="line blue">अनुभवांतून शिकण्यासाठी एक सुरक्षित आणि प्रेरणादायी</div> <div class="line blue">व्यासपीठ उपलब्ध करून देणे गरजेचे असते.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">05</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">५. शिक्षकाची भूमिका - प्रेरक आणि सह-अध्ययनकर्ता</div> <div class="line"></div> <div class="line blue indent">ज्ञानरचनावादात शिक्षकाची आणखी एक महत्त्वाची</div> <div class="line blue">भूमिका म्हणजे 'प्रेरक' (Motivator). विद्यार्थ्यांच्या</div> <div class="line blue">मनात शिक्षणाविषयी आणि नवीन गोष्टी जाणून घेण्याविषयी</div> <div class="line blue">प्रचंड कुतूहल निर्माण करण्याचे काम शिक्षकाला करावे</div> <div class="line blue">लागते. विद्यार्थ्याने विचारलेल्या प्रत्येक प्रश्नाचा आदर</div> <div class="line blue">करणे आणि त्यांच्या चुकीच्या उत्तरांवर न रागावता, त्यांना</div> <div class="line blue">योग्य उत्तरापर्यंत पोहोचण्यासाठी प्रोत्साहन देणे हे</div> <div class="line blue">अत्यंत आवश्यक आहे. जेव्हा विद्यार्थ्याला स्वतःवर</div> <div class="line blue">आणि स्वतःच्या विचार प्रक्रियेवर विश्वास वाटू लागतो,</div> <div class="line blue">तेव्हाच खऱ्या अर्थाने ज्ञानरचना घडते. तसेच, आधुनिक</div> <div class="line blue">काळात शिक्षक हा 'सर्वज्ञानी' राहिला नसून तो एक</div> <div class="line blue">'सह-अध्ययनकर्ता' (Co-learner) बनला आहे. माहितीच्या</div> <div class="line blue">या विस्फोटाच्या युगात शिक्षकानेही विद्यार्थ्यांसोबत</div> <div class="line blue">नवीन गोष्टी शिकण्याची तयारी ठेवली पाहिजे. वर्गात</div> <div class="line blue">एखाद्या विषयावर चर्चा सुरू असताना, शिक्षकाने आपला</div> <div class="line blue">मुद्दा विद्यार्थ्यांवर न लादता, त्यांच्या विचारांना आणि</div> <div class="line blue">मतांना योग्य तो वाव दिला पाहिजे. विद्यार्थ्यांसोबत</div> <div class="line blue">काम करताना स्वतःलाही अद्ययावत ठेवणे हे एक</div> <div class="line blue">आदर्श ज्ञानरचनावादी शिक्षकाचे लक्षण आहे.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">06</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">६. ज्ञानरचनावादी वर्गखोलीचे वातावरण</div> <div class="line"></div> <div class="line blue indent">शिक्षकाच्या भूमिकेइतकेच ज्ञानरचनावादी वर्गखोलीचे</div> <div class="line blue">वातावरणही अत्यंत महत्त्वाचे असते आणि हे वातावरण</div> <div class="line blue">निर्माण करण्याची जबाबदारी शिक्षकाचीच असते.</div> <div class="line blue">पारंपारिक वर्गाप्रमाणे एका रांगेत शांत बसणारे विद्यार्थी</div> <div class="line blue">हे ज्ञानरचनावादाचे चित्र नाही. येथील वर्गखोली ही अत्यंत</div> <div class="line blue">जिवंत, कृतीशील आणि संवादाने भरलेली असते. वर्गातील</div> <div class="line blue">बैठक व्यवस्था ही गोलाकार किंवा गटागटाने बसण्यासाठी</div> <div class="line blue">अनुकूल असावी लागते, जेणेकरून विद्यार्थ्यांमध्ये</div> <div class="line blue">जास्तीत जास्त चर्चा आणि विचारांची देवाणघेवाण होऊ</div> <div class="line blue">शकेल. वर्गखोलीत विविध प्रकारचे शैक्षणिक साहित्य,</div> <div class="line blue">चित्रे, मॉडेल्स आणि तंत्रज्ञानाची साधने उपलब्ध असणे</div> <div class="line blue">आवश्यक आहे. शिक्षकाने असे वातावरण निर्माण केले</div> <div class="line blue">पाहिजे जिथे प्रत्येक विद्यार्थ्याला आपले मत मांडण्याचे,</div> <div class="line blue">प्रश्न विचारण्याचे आणि शंका उपस्थित करण्याचे पूर्ण</div> <div class="line blue">स्वातंत्र्य असेल. विद्यार्थ्यांच्या मनात शिक्षकाविषयी</div> <div class="line blue">भीती नसावी, तर आदर आणि मैत्रीची भावना असावी.</div> <div class="line blue">जेव्हा वर्गखोलीतील वातावरण लोकशाहीवादी आणि मोकळे</div> <div class="line blue">असते, तेव्हाच विद्यार्थी खऱ्या अर्थाने मुक्तपणे विचार</div> <div class="line blue">करू शकतात आणि त्यांच्या सर्जनशीलतेला चालना मिळते.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">07</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">७. विद्यार्थ्यांचा सक्रिय सहभाग आणि शिक्षकांचे नियोजन</div> <div class="line"></div> <div class="line blue indent">ज्ञानरचनावादात कोणतेही अध्ययन हे विद्यार्थ्यांच्या</div> <div class="line blue">सक्रिय सहभागाशिवाय पूर्ण होऊ शकत नाही. शिक्षकाने</div> <div class="line blue">आपले सर्व लक्ष विद्यार्थी खऱ्या अर्थाने कृतीत गुंतले</div> <div class="line blue">आहेत की नाही, यावर केंद्रित केले पाहिजे. यासाठी</div> <div class="line blue">शिक्षकाचे 'पाठ नियोजन' अत्यंत काटेकोर आणि कल्पक</div> <div class="line blue">असावे लागते. शिक्षकाने वर्गात जाण्यापूर्वीच पाठाची अशी</div> <div class="line blue">आखणी करावी, ज्यामध्ये विद्यार्थ्यांसाठी विविध कृती,</div> <div class="line blue">खेळ, प्रकल्प आणि प्रसंग समाविष्ट असतील. उदाहरणार्थ,</div> <div class="line blue">जर विज्ञानाचा एखादा प्रयोग शिकवायचा असेल, तर</div> <div class="line blue">शिक्षकाने केवळ फळ्यावर प्रयोग समजावून न सांगता,</div> <div class="line blue">विद्यार्थ्यांना गट करून तो प्रयोग स्वतः हाताळण्याची संधी</div> <div class="line blue">दिली पाहिजे. या प्रक्रियेत शिक्षक फक्त साहित्य पुरवतो</div> <div class="line blue">आणि सुरक्षिततेची काळजी घेतो, पण मुख्य कृती</div> <div class="line blue">विद्यार्थी स्वतः करतात. शिक्षकाने विद्यार्थ्यांना असे</div> <div class="line blue">विषय आणि समस्या द्याव्यात ज्या त्यांच्या दैनंदिन</div> <div class="line blue">जीवनाशी निगडीत असतील. यामुळे विद्यार्थ्यांचा</div> <div class="line blue">विषयातील रस वाढतो आणि ते अधिक स्वयंस्फूर्तीने</div> <div class="line blue">अध्ययन प्रक्रियेत सहभागी होतात.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">08</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">८. ज्ञानरचनावादानुसार मूल्यमापन पद्धती</div> <div class="line"></div> <div class="line blue indent">पारंपारिक मूल्यमापन पद्धती आणि ज्ञानरचनावादी</div> <div class="line blue">मूल्यमापन पद्धती यामध्ये जमीन-अस्मानाचा फरक आहे.</div> <div class="line blue">ज्ञानरचनावादात मूल्यमापन ही वर्षाच्या शेवटी घेतली</div> <div class="line blue">जाणारी केवळ एक परीक्षा नसून, ती एक निरंतर चालणारी</div> <div class="line blue">प्रक्रिया आहे. येथे शिक्षकाला विद्यार्थ्यांचे 'सातत्यपूर्ण</div> <div class="line blue">आणि सर्वंकष मूल्यमापन' करावे लागते. यामध्ये केवळ</div> <div class="line blue">विद्यार्थ्याची लेखी परीक्षा न घेता, त्याचे वर्गातील दैनंदिन</div> <div class="line blue">वर्तन, कृतीतील सहभाग, इतरांसोबत काम करण्याची</div> <div class="line blue">वृत्ती आणि त्याची विचार करण्याची पद्धत या सर्व</div> <div class="line blue">गोष्टींचे निरीक्षण शिक्षकाला करावे लागते. यासाठी</div> <div class="line blue">शिक्षक विविध साधने आणि तंत्रे वापरू शकतो, जसे की</div> <div class="line blue">पोर्टफोलिओ, रुब्रिक्स, प्रकल्प अहवाल, प्रात्यक्षिके</div> <div class="line blue">आणि स्वयं-मूल्यमापन. विद्यार्थ्याला त्याच्या स्वतःच्या</div> <div class="line blue">प्रगतीचे मूल्यमापन करण्याची संधी देणे हे ज्ञानरचनावादाचे</div> <div class="line blue">एक मोठे वैशिष्ट्य आहे. शिक्षकाने मूल्यमापनाचा उपयोग</div> <div class="line blue">विद्यार्थ्याला शिक्षा करण्यासाठी किंवा त्याची तुलना</div> <div class="line blue">करण्यासाठी न करता, त्याच्या पुढील प्रगतीसाठी सकारात्मक</div> <div class="line blue">अभिप्राय देण्यासाठी केला पाहिजे.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">09</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">९. शिक्षकासमोरील आव्हाने आणि उपाय</div> <div class="line"></div> <div class="line blue indent">ज्ञानरचनावाद ही अत्यंत प्रभावी प्रणाली असली तरी, ती</div> <div class="line blue">प्रत्यक्ष वर्गात राबवताना शिक्षकांसमोर अनेक मोठी</div> <div class="line blue">आव्हाने उभी राहतात. सर्वात मोठे आव्हान म्हणजे</div> <div class="line blue">वर्गातील विद्यार्थी संख्या. जेव्हा वर्गात ५०-६० विद्यार्थी</div> <div class="line blue">असतात, तेव्हा प्रत्येक विद्यार्थ्याकडे वैयक्तिक लक्ष</div> <div class="line blue">देणे आणि प्रत्येकाच्या गतीनुसार त्यांना शिकू देणे हे</div> <div class="line blue">शिक्षकासाठी खूप कठीण जाते. दुसरे आव्हान म्हणजे</div> <div class="line blue">वेळेचे व्यवस्थापन. ज्ञानरचनावादी कृती आणि चर्चा</div> <div class="line blue">करण्यासाठी पारंपारिक पद्धतीपेक्षा खूप जास्त वेळ</div> <div class="line blue">लागतो, त्यामुळे ठराविक वेळेत अभ्यासक्रम पूर्ण</div> <div class="line blue">करण्याचा दबाव शिक्षकांवर असतो. याशिवाय, योग्य</div> <div class="line blue">शैक्षणिक साहित्याचा आणि सोयीसुविधांचा अभाव ही</div> <div class="line blue">देखील एक मोठी समस्या आहे. या आव्हानांवर मात</div> <div class="line blue">करण्यासाठी शिक्षकाला अधिक कल्पक आणि संयमी</div> <div class="line blue">व्हावे लागते. तंत्रज्ञानाचा जास्तीत जास्त वापर करून</div> <div class="line blue">शिक्षक आपली वेळ आणि ऊर्जा वाचवू शकतात. तसेच,</div> <div class="line blue">विद्यार्थ्यांचे छोटे गट करून गट-प्रमुखाची नेमणूक केल्यास</div> <div class="line blue">मोठ्या वर्गाचे व्यवस्थापन करणे थोडे सोपे होऊ शकते.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+    <div class="journal-page">
+        <svg class="ms-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <rect width="512" height="512" fill="#000000" rx="100"/>
+            <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="250" fill="#a855f7" text-anchor="middle" dominant-baseline="middle" letter-spacing="-10">MS</text>
+        </svg>
+
+        <div class="margin-line"></div>
+        <div class="header-box">
+            <div class="header-row">Page No. <span class="handwriting">10</span></div>
+            <div class="header-row">Date <span class="handwriting">__/__/2026</span></div>
+        </div>
+        <div class="ruled-area">
+            <div class="line"></div> <div class="line black">१०. निष्कर्ष</div> <div class="line"></div> <div class="line blue indent">थोडक्यात सांगायचे तर, ज्ञानरचनावाद ही एक अशी</div> <div class="line blue">शैक्षणिक क्रांती आहे जिने शिक्षक आणि विद्यार्थी यांच्यातील</div> <div class="line blue">पारंपारिक नाते पूर्णपणे बदलून टाकले आहे. आजचा</div> <div class="line blue">विद्यार्थी हा माहितीच्या महासागरात पोहत आहे; त्याला</div> <div class="line blue">केवळ माहिती देणाऱ्या व्यक्तीची गरज नाही, तर त्या</div> <div class="line blue">माहितीचे ज्ञानात रूपांतर कसे करावे, हे शिकवणाऱ्या</div> <div class="line blue">एका खऱ्या मार्गदर्शकाची गरज आहे. आणि हीच भूमिका</div> <div class="line blue">आजच्या ज्ञानरचनावादी शिक्षकाला पार पाडायची आहे.</div> <div class="line blue">जेव्हा शिक्षक आपल्या अधिकाराचा आणि वर्चस्वाचा</div> <div class="line blue">त्याग करून विद्यार्थ्याला त्याच्या विचार प्रक्रियेचा</div> <div class="line blue">शिल्पकार बनण्याची संधी देतो, तेव्हाच खऱ्या अर्थाने</div> <div class="line blue">सुजाण आणि विचारशील पिढी घडते. ज्ञानरचनावादाचा</div> <div class="line blue">अवलंब करणे हे एका दिवसाचे काम नाही, त्यासाठी</div> <div class="line blue">शिक्षकाला आपल्या मानसिकतेत आणि शिकवण्याच्या</div> <div class="line blue">पद्धतीत सातत्याने सकारात्मक बदल करावे लागतात.</div> <div class="line blue">भारताच्या भावी उज्ज्वल भविष्यासाठी आणि लोकशाहीच्या</div> <div class="line blue">बळकटीकरणासाठी ज्ञानरचनावादी दृष्टिकोन बाळगणारे</div> <div class="line blue">आणि विद्यार्थ्यांच्या पंखांना बळ देणारे शिक्षक ही</div> <div class="line blue">आजच्या काळाची सर्वात मोठी गरज आहे.</div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> <div class="line"></div> </div>
+    </div>
+
+</body>
+</html>
